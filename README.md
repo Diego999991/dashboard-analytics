@@ -1,16 +1,35 @@
-# React + Vite
+# Analytics Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Responsive analytics dashboard built with React, Vite and Tailwind CSS. It uses sample data for demonstration.
 
-Currently, two official plugins are available:
+**[Live demo](https://dashboard-analytics-mocha.vercel.app)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- KPI cards for revenue, active users, orders and conversion rate
+- Monthly sales and revenue distribution charts with Recharts
+- Recent users table with status
+- Responsive layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+- React 19
+- Vite 7
+- Tailwind CSS 3
+- Recharts 3
+- Lucide React (icons)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Running locally
+
+```bash
+git clone https://github.com/Diego999991/dashboard-analytics.git
+cd dashboard-analytics
+npm install
+npm run dev
+```
+
+Then open the local address that Vite prints in the terminal.
+
+## Author
+
+Diego Nóbrega Mariano: [GitHub](https://github.com/Diego999991) · [LinkedIn](https://www.linkedin.com/in/diego-n%C3%B3brega-042a69352)
